@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="floppy" viewBox="0 0 13 13">
+    <path
+      fill="currentColor"
+      shape-rendering="crispEdges"
+      d="M0 0h11v1H0zM0 0h1v13H0zM0 12h13v1H0zM12 2h1v11h-1zM11 2h1v1h-1zM3 1h9v1H3zM3 2h4v3H3zM9 2h1v2H9zM3 4h7v1H3zM2 7h9v1H2zM2 8h1v2H2zM10 8h1v2h-1zM2 10h9v1H2z"
+    />
+  </symbol>
+</svg>

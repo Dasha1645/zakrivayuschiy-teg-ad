@@ -1,1 +1,62 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  /* Шрифты */
+  --font-main: "Inter";
+  --font-accent: "PressStart2P";
+  --font-weight-card-text: 400;
+  --font-weight-card-title: 785;
+
+  /* Цвета */
+  --text-color: #000;
+  --surface-color: #fff;
+  --border-color: #000;
+  --accent-color: #000;
+
+  /* Фон страницы */
+  --background-stripe-color: #d3d3d3;
+  --background-start-color: #e7e7e7;
+  --background-end-color: #1a1a1a;
+  --page-background-color: #e7e7e7;
+  --page-background-image:
+    repeating-linear-gradient(
+      to right,
+      var(--background-stripe-color) 0 2px,
+      transparent 2px 4px
+    ),
+    repeating-linear-gradient(
+      to bottom,
+      var(--background-stripe-color) 0 2px,
+      transparent 2px 4px
+    ),
+    linear-gradient(
+      to bottom,
+      var(--background-start-color) 0.01%,
+      var(--background-end-color) 100%
+    );
+
+  /* Ширина шапки и карточек */
+  --block-width: clamp(320px, 100%, 700px);
+
+  /* Шапка */
+  --logo-font-size: clamp(41px, 13.07vw, 65px);
+  --title-font-size: clamp(14px, 3.73vw, 23px);
+  /* Отступ сверху до логотипа. Меняй это число, высота шапки не изменится */
+  --header-padding-block-start: 130px;
+  /* Сумма верхнего и нижнего отступа (не трогать): даёт высоту шапки 368px / 327px */
+  --header-padding-block-sum: clamp(244px, 4.92vw + 225.5px, 260px);
+
+  /* Лейбл на картинке */
+  --label-text-color: #000;
+  --text-stroke-color: #fff;
+
+  /* Кнопки: белый текст и белый фон + mix-blend-mode: difference */
+  --button-background-color: #fff;
+  --button-text-color: #fff;
+  --button-fill-color: #000;
+
+  /* Сердце */
+  --contour-color: #000;
+  --animation-fill-color: #f00;
+
+  /* Диалог */
+  --backdrop-color: rgb(0 0 0 / 75%);
+}
