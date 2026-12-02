@@ -1,1 +1,1 @@
-https://github.com/Dasha1645/zakrivayuschiy-teg-ad.git
+В этой папке будут храниться все необходимые SVG-файлы для сайта.
